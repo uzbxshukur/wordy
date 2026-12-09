@@ -6,9 +6,8 @@ Wordy is an interactive vocabulary experience designed to make exploring languag
 
 Rather than presenting words as simple definitions to memorise, Wordy offers an interactive environment where users can discover vocabulary, experiment with words and explore different ways of engaging with language.
 
-**[🌐 Open Wordy — Live Demo](https://preview-chat-9425db91-31e4-44e2-b5c7-ec5b4002d7a8.space-z.ai/)**
+https://wordy-one.vercel.app/
 
-**[📦 Explore the GitHub Repository](https://github.com/ahdjdj123/wordy)**
 
 ---
 
